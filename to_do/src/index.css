@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.signup-container input {
+  margin: 10px 0;
+  padding: 8px;
+  width: 200px;
+}
+
+.signup-container button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.todo-container {
+  padding: 20px;
+}
+
+.todo-container input {
+  padding: 6px;
+  margin-right: 8px;
+}
+
+.todo-container button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.todo-container ul {
+  margin-top: 20px;
+  padding-left: 20px;
+}
